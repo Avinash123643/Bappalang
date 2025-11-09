@@ -1,0 +1,11 @@
+bolo
+kaam add(x, y):
+    wapas x + y
+
+bappa num = 0
+jabtak num < 5:
+    num = add(num, 1)
+    bol("Counting:", num)
+
+bol("Ho gaya re! 😅")
+the end
